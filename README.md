@@ -17,7 +17,7 @@ iFlow CLI to OpenAI API bridge. Converts iFlow CLI AI services (glm-5, kimi, qwe
 ```bash
 # Clone this repository
 git clone https://github.com/wangfeiwest2025/openclaw-integration-skills.git
-cd openclaw-integration-skills/skills/iflow2api
+cd openclaw-integration-skills/iflow2api
 
 # Follow SKILL.md for detailed setup instructions
 ```
@@ -33,6 +33,24 @@ Xiaohongshu (RedNote) MCP server integration for content publishing and interact
 **Prerequisites:**
 - xiaohongshu-mcp-darwin-amd64 binary
 - QR code login via xiaohongshu-login-darwin-amd64
+
+### tweetclaw
+TweetClaw OpenClaw plugin for structured X/Twitter automation through Xquik.
+
+**Features:**
+- Search tweets and search tweet replies
+- Monitor tweets and deliver webhooks
+- Follower export and user lookup
+- Media upload and media download
+- Reviewed post tweets, post tweet replies, direct messages, and giveaway draws
+
+**Setup:**
+```bash
+openclaw plugins install @xquik/tweetclaw
+openclaw config set tools.alsoAllow '["explore", "tweetclaw"]'
+```
+
+Use the [GitHub repo](https://github.com/Xquik-dev/tweetclaw) for source and the [ClawHub listing](https://clawhub.ai/plugins/@xquik/tweetclaw) for discovery. npm remains the install source.
 
 ### tavily-search
 AI-optimized web search via Tavily API.
